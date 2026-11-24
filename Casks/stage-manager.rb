@@ -1,6 +1,6 @@
 cask "stage-manager" do
-  version "1.9.1"
-  sha256 "c328556f0fb433bde1d2ea0ee4b5dd972ddd0b8aeb6d79c708279ed8c07c6069"
+  version "1.9.2"
+  sha256 "35764738e31c4080fd8079f2a36442a0813475fd41808e313121b8c94c86bee8"
 
   url "https://github.com/eugene-tea/stage-manager/releases/download/v#{version}/Stage-Manager.dmg"
   name "Stage Manager"
